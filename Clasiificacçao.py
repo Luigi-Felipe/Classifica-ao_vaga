@@ -52,7 +52,7 @@ def avaliar_candidato(
     diferenciais = normalizar_set(vaga.diferenciais)
     habilidades = normalizar_set(candidato.habilidades)
 
-                                               # Habilidades Obrigatórias
+                                               #  Habilidades Obrigatórias
     habilidades_atendidas = requisitos.intersection(habilidades)
     faltantes = requisitos - habilidades
     atende_requisitos = len(faltantes) == 0
